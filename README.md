@@ -34,7 +34,8 @@ Not affiliated with ZWILLING J.A. Henckels.
 
 ## Availability
 
-[Lidmark on Google Play](https://play.google.com/store/apps/details?id=com.growingpeas.vacbox&referrer=utm_source%3Dgithub%26utm_campaign%3Dlidmark-about), Android 8 and later. Privacy policy:
+[Lidmark on Google Play](https://play.google.com/store/apps/details?id=com.growingpeas.vacbox&referrer=utm_source%3Dgithub%26utm_campaign%3Dlidmark-about), Android 8 and later. Product page:
+[growingpeas.dev/lidmark](https://growingpeas.dev/lidmark/?utm_source=github&utm_campaign=lidmark-about). Privacy policy:
 [growingpeas.dev/lidmark/privacy](https://growingpeas.dev/lidmark/privacy).
 
 I build Lidmark on my own. Questions or ideas: info@growingpeas.dev.
