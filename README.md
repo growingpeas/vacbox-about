@@ -2,7 +2,7 @@
 
 **Scan the code on your vacuum boxes and see what to eat first.**
 
-Lidmark reads the QR code or NFC tag already on your vacuum food boxes, lids and bags, and keeps track of what is inside and when to eat it. If the ZWILLING app for Fresh & Save containers stops working at the end of 2026, your boxes keep working with Lidmark.
+Lidmark reads the QR code or NFC tag already on your vacuum food boxes, lids and bags, and keeps track of what is inside and when to eat it. The last day of the ZWILLING app for Fresh & Save containers is 31 December 2026: the codes on your boxes still work with Lidmark.
 
 ## What it does
 
